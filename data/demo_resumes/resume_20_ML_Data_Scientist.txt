@@ -1,0 +1,18 @@
+Morgan Johnson
+Email: morgan.johnson@example.com | Phone: 555-6930
+
+SUMMARY
+Experienced Machine Learning Engineer with 9 years of experience specializing in Scikit-Learn, PyTorch, Python. Passionate about building scalable solutions and driving impact.
+
+EXPERIENCE
+Machine Learning Engineer | TechCorp
+Duration: 9 years
+- Developed and maintained core systems using Scikit-Learn and PyTorch.
+- Collaborated with cross-functional teams to deliver high-quality products.
+- Led a team of engineers to optimize infrastructure, reducing costs by 15%.
+
+EDUCATION
+B.A. Business Administration | State University | Graduated: 2014
+
+SKILLS
+Scikit-Learn, PyTorch, Python, NLP, TensorFlow, MLOps, Computer Vision, SQL, AWS SageMaker, Pandas

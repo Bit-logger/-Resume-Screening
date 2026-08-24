@@ -1,0 +1,17 @@
+Sam Anderson
+Email: sam.anderson@example.com | Phone: 555-4518
+
+SUMMARY
+Experienced DevOps Engineer with 1 years of experience specializing in Docker, CI/CD, GitHub Actions. Passionate about building scalable solutions and driving impact.
+
+EXPERIENCE
+DevOps Engineer | CloudSystems
+Duration: 1 years
+- Developed and maintained core systems using Docker and CI/CD.
+- Collaborated with cross-functional teams to deliver high-quality products.
+
+EDUCATION
+M.S. Computer Science | State University | Graduated: 2022
+
+SKILLS
+Docker, CI/CD, GitHub Actions, Linux, Bash, AWS, Terraform

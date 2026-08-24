@@ -1,0 +1,19 @@
+Job Title: Junior Backend Engineer
+Minimum Experience: 1+ years
+
+About the Role:
+We are looking for a Junior Backend Engineer to join our fast-paced engineering team. You will be responsible for designing and implementing critical systems.
+
+Required Skills:
+- Go
+- Docker
+- FastAPI
+- PostgreSQL
+
+Preferred Skills:
+- Django
+- Redis
+- REST APIs
+
+Education Requirement:
+Bachelor's degree in a relevant field.

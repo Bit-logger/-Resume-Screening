@@ -1,0 +1,18 @@
+Alex Moore
+Email: alex.moore@example.com | Phone: 555-5224
+
+SUMMARY
+Experienced React Developer with 6 years of experience specializing in TailwindCSS, Figma, React. Passionate about building scalable solutions and driving impact.
+
+EXPERIENCE
+React Developer | TechCorp
+Duration: 6 years
+- Developed and maintained core systems using TailwindCSS and Figma.
+- Collaborated with cross-functional teams to deliver high-quality products.
+- Led a team of engineers to optimize infrastructure, reducing costs by 15%.
+
+EDUCATION
+B.S. Information Technology | Global University | Graduated: 2017
+
+SKILLS
+TailwindCSS, Figma, React, Redux, Next.js, HTML, JavaScript, CSS, Vue.js, TypeScript

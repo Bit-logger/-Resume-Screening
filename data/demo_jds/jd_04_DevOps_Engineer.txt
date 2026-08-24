@@ -1,0 +1,19 @@
+Job Title: Junior DevOps Engineer
+Minimum Experience: 1+ years
+
+About the Role:
+We are looking for a Junior DevOps Engineer to join our fast-paced engineering team. You will be responsible for designing and implementing critical systems.
+
+Required Skills:
+- AWS
+- Jenkins
+- Bash
+- Docker
+
+Preferred Skills:
+- Kubernetes
+- GCP
+- Terraform
+
+Education Requirement:
+Bachelor's degree in a relevant field.

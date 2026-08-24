@@ -1,0 +1,18 @@
+Taylor Johnson
+Email: taylor.johnson@example.com | Phone: 555-1879
+
+SUMMARY
+Experienced Senior Product Manager with 8 years of experience specializing in Product Strategy, UX Design, Jira. Passionate about building scalable solutions and driving impact.
+
+EXPERIENCE
+Senior Product Manager | HealthAI
+Duration: 8 years
+- Developed and maintained core systems using Product Strategy and UX Design.
+- Collaborated with cross-functional teams to deliver high-quality products.
+- Led a team of engineers to optimize infrastructure, reducing costs by 15%.
+
+EDUCATION
+B.S. Information Technology | National College | Graduated: 2015
+
+SKILLS
+Product Strategy, UX Design, Jira, A/B Testing, Agile, Data Analysis, Scrum, Stakeholder Management

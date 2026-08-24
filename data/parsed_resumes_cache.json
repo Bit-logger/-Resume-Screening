@@ -1,0 +1,802 @@
+[
+  {
+    "full_name": "Taylor Johnson",
+    "total_experience_years": 8,
+    "education": [
+      {
+        "degree": "B.S.",
+        "field": "Information Technology",
+        "institution": "National College",
+        "year": 2015
+      }
+    ],
+    "skills": {
+      "Programming Languages": [],
+      "Frameworks": [],
+      "Databases": [],
+      "Cloud/DevOps": [],
+      "ML/AI": [],
+      "Soft Skills": [
+        "Product Strategy",
+        "UX Design",
+        "Jira",
+        "A/B Testing",
+        "Agile",
+        "Data Analysis",
+        "Scrum",
+        "Stakeholder Management"
+      ]
+    },
+    "work_history": [
+      {
+        "title": "Senior Product Manager",
+        "company": "HealthAI",
+        "duration_years": 8,
+        "description": "Developed and maintained core systems using Product Strategy and UX Design. Collaborated with cross-functional teams to deliver high-quality products. Led a team of engineers to optimize infrastructure, reducing costs by 15%."
+      }
+    ],
+    "certifications": [],
+    "raw_text": "Taylor Johnson\nEmail: taylor.johnson@example.com | Phone: 555-1879\n\nSUMMARY\nExperienced Senior Product Manager with 8 years of experience specializing in Product Strategy, UX Design, Jira. Passionate about building scalable solutions and driving impact.\n\nEXPERIENCE\nSenior Product Manager | HealthAI\nDuration: 8 years\n- Developed and maintained core systems using Product Strategy and UX Design.\n- Collaborated with cross-functional teams to deliver high-quality products.\n- Led a team of engineers to optimize infrastructure, reducing costs by 15%.\n\nEDUCATION\nB.S. Information Technology | National College | Graduated: 2015\n\nSKILLS\nProduct Strategy, UX Design, Jira, A/B Testing, Agile, Data Analysis, Scrum, Stakeholder Management\n",
+    "candidate_id": "ae329cfa-440d-4a70-abfa-d450aae177c7"
+  },
+  {
+    "full_name": "Blake Wilson",
+    "total_experience_years": 3,
+    "education": [
+      {
+        "degree": "B.S.",
+        "field": "Information Technology",
+        "institution": "Global University",
+        "year": 2020
+      }
+    ],
+    "skills": {
+      "Programming Languages": [
+        "Go",
+        "Python"
+      ],
+      "Frameworks": [
+        "REST APIs"
+      ],
+      "Databases": [
+        "Redis"
+      ],
+      "Cloud/DevOps": [],
+      "ML/AI": [],
+      "Soft Skills": []
+    },
+    "work_history": [
+      {
+        "title": "Backend Engineer",
+        "company": "Innovate LLC",
+        "duration_years": 3,
+        "description": "Developed and maintained core systems using REST APIs and Go. Collaborated with cross-functional teams to deliver high-quality products."
+      }
+    ],
+    "certifications": [],
+    "raw_text": "Blake Wilson\nEmail: blake.wilson@example.com | Phone: 555-2538\n\nSUMMARY\nExperienced Backend Engineer with 3 years of experience specializing in REST APIs, Go, Python. Passionate about building scalable solutions and driving impact.\n\nEXPERIENCE\nBackend Engineer | Innovate LLC\nDuration: 3 years\n- Developed and maintained core systems using REST APIs and Go.\n- Collaborated with cross-functional teams to deliver high-quality products.\n\nEDUCATION\nB.S. Information Technology | Global University | Graduated: 2020\n\nSKILLS\nREST APIs, Go, Python, Redis\n",
+    "candidate_id": "9abc0cda-6c52-4466-86f8-37b9ff4a11be"
+  },
+  {
+    "full_name": "Drew Davis",
+    "total_experience_years": 9,
+    "education": [
+      {
+        "degree": "M.S.",
+        "field": "Computer Science",
+        "institution": "Tech Institute of Technology",
+        "year": 2014
+      }
+    ],
+    "skills": {
+      "Programming Languages": [],
+      "Frameworks": [
+        "Kubernetes",
+        "Terraform",
+        "Jenkins"
+      ],
+      "Databases": [],
+      "Cloud/DevOps": [
+        "AWS",
+        "GCP"
+      ],
+      "ML/AI": [],
+      "Soft Skills": [
+        "Collaboration",
+        "Leadership"
+      ]
+    },
+    "work_history": [
+      {
+        "title": "Site Reliability Engineer",
+        "company": "GlobalTech",
+        "duration_years": 9,
+        "description": "Developed and maintained core systems using Kubernetes and Terraform. Collaborated with cross-functional teams to deliver high-quality products. Led a team of engineers to optimize infrastructure, reducing costs by 15%."
+      }
+    ],
+    "certifications": [],
+    "raw_text": "Drew Davis\nEmail: drew.davis@example.com | Phone: 555-7609\n\nSUMMARY\nExperienced Site Reliability Engineer with 9 years of experience specializing in Kubernetes, Terraform, Jenkins. Passionate about building scalable solutions and driving impact.\n\nEXPERIENCE\nSite Reliability Engineer | GlobalTech\nDuration: 9 years\n- Developed and maintained core systems using Kubernetes and Terraform.\n- Collaborated with cross-functional teams to deliver high-quality products.\n- Led a team of engineers to optimize infrastructure, reducing costs by 15%.\n\nEDUCATION\nM.S. Computer Science | Tech Institute of Technology | Graduated: 2014\n\nSKILLS\nKubernetes, Terraform, Jenkins, AWS, Docker, Linux, CI/CD, GCP\n",
+    "candidate_id": "5b1efd80-342d-47ed-8354-b741f79f7cc3"
+  },
+  {
+    "full_name": "Blake Thomas",
+    "total_experience_years": 5,
+    "education": [
+      {
+        "degree": "M.S.",
+        "field": "Computer Science",
+        "institution": "State University",
+        "year": 2018
+      }
+    ],
+    "skills": {
+      "Programming Languages": [],
+      "Frameworks": [
+        "Jenkins",
+        "GitHub Actions"
+      ],
+      "Databases": [],
+      "Cloud/DevOps": [
+        "Terraform",
+        "GCP",
+        "Docker",
+        "CI/CD",
+        "Kubernetes"
+      ],
+      "ML/AI": [],
+      "Soft Skills": [
+        "Collaborative"
+      ]
+    },
+    "work_history": [
+      {
+        "title": "Site Reliability Engineer",
+        "company": "DataWorks",
+        "duration_years": 5,
+        "description": "Developed and maintained core systems using Jenkins and GitHub Actions. Collaborated with cross-functional teams to deliver high-quality products. Led a team of engineers to optimize infrastructure, reducing costs by 15%."
+      }
+    ],
+    "certifications": [],
+    "raw_text": "Blake Thomas\nEmail: blake.thomas@example.com | Phone: 555-4430\n\nSUMMARY\nExperienced Site Reliability Engineer with 5 years of experience specializing in Jenkins, GitHub Actions, Terraform. Passionate about building scalable solutions and driving impact.\n\nEXPERIENCE\nSite Reliability Engineer | DataWorks\nDuration: 5 years\n- Developed and maintained core systems using Jenkins and GitHub Actions.\n- Collaborated with cross-functional teams to deliver high-quality products.\n- Led a team of engineers to optimize infrastructure, reducing costs by 15%.\n\nEDUCATION\nM.S. Computer Science | State University | Graduated: 2018\n\nSKILLS\nJenkins, GitHub Actions, Terraform, GCP, Linux, Docker, CI/CD, Kubernetes\n",
+    "candidate_id": "47f8ed77-f103-4038-a5c1-90521e0d2fa3"
+  },
+  {
+    "full_name": "Alex Miller",
+    "total_experience_years": 1,
+    "education": [
+      {
+        "degree": "B.S.",
+        "field": "Computer Science",
+        "institution": "Tech Institute of Technology",
+        "year": 2022
+      }
+    ],
+    "skills": {
+      "Programming Languages": [
+        "TypeScript"
+      ],
+      "Frameworks": [
+        "Vue.js",
+        "React",
+        "TailwindCSS"
+      ],
+      "Design Tools": [
+        "Figma"
+      ]
+    },
+    "work_history": [
+      {
+        "title": "Frontend Engineer",
+        "company": "TechCorp",
+        "duration_years": 1,
+        "description": "Developed and maintained core systems using Figma and Vue.js. Collaborated with cross-functional teams to deliver high-quality products."
+      }
+    ],
+    "certifications": [],
+    "raw_text": "Alex Miller\nEmail: alex.miller@example.com | Phone: 555-4167\n\nSUMMARY\nExperienced Frontend Engineer with 1 years of experience specializing in Figma, Vue.js, TailwindCSS. Passionate about building scalable solutions and driving impact.\n\nEXPERIENCE\nFrontend Engineer | TechCorp\nDuration: 1 years\n- Developed and maintained core systems using Figma and Vue.js.\n- Collaborated with cross-functional teams to deliver high-quality products.\n\nEDUCATION\nB.S. Computer Science | Tech Institute of Technology | Graduated: 2022\n\nSKILLS\nFigma, Vue.js, TailwindCSS, React, TypeScript\n",
+    "candidate_id": "4f8fca89-c031-4336-9b23-f92005c45212"
+  },
+  {
+    "full_name": "Alex Jones",
+    "total_experience_years": 10,
+    "education": [
+      {
+        "degree": "B.S.",
+        "field": "Computer Science",
+        "institution": "State University",
+        "year": 2013
+      }
+    ],
+    "skills": {
+      "Programming Languages": [
+        "HTML",
+        "TypeScript"
+      ],
+      "Frameworks": [
+        "React",
+        "Vue.js",
+        "Next.js",
+        "TailwindCSS"
+      ],
+      "Soft Skills": [
+        "Collaboration",
+        "Leadership"
+      ]
+    },
+    "work_history": [
+      {
+        "title": "React Developer",
+        "company": "Fintech Solutions",
+        "duration_years": 10,
+        "description": "Developed and maintained core systems using HTML and Vue.js. Collaborated with cross-functional teams to deliver high-quality products. Led a team of engineers to optimize infrastructure, reducing costs by 15%."
+      }
+    ],
+    "certifications": [],
+    "raw_text": "Alex Jones\nEmail: alex.jones@example.com | Phone: 555-6017\n\nSUMMARY\nExperienced React Developer with 10 years of experience specializing in HTML, Vue.js, TailwindCSS. Passionate about building scalable solutions and driving impact.\n\nEXPERIENCE\nReact Developer | Fintech Solutions\nDuration: 10 years\n- Developed and maintained core systems using HTML and Vue.js.\n- Collaborated with cross-functional teams to deliver high-quality products.\n- Led a team of engineers to optimize infrastructure, reducing costs by 15%.\n\nEDUCATION\nB.S. Computer Science | State University | Graduated: 2013\n\nSKILLS\nHTML, Vue.js, TailwindCSS, Next.js, TypeScript, React, CSS, Figma\n",
+    "candidate_id": "7ac6406c-40e8-4967-8348-f0ca073055ee"
+  },
+  {
+    "full_name": "Avery Anderson",
+    "total_experience_years": 6,
+    "education": [
+      {
+        "degree": "B.S.",
+        "field": "Computer Science",
+        "institution": "Tech Institute of Technology",
+        "year": 2017
+      }
+    ],
+    "skills": {
+      "Programming Languages": [
+        "Bash"
+      ],
+      "Frameworks": [
+        "CI/CD",
+        "GitHub Actions",
+        "Terraform",
+        "Jenkins"
+      ],
+      "Databases": [],
+      "Cloud/DevOps": [
+        "GCP",
+        "AWS"
+      ],
+      "ML/AI": [],
+      "Soft Skills": []
+    },
+    "work_history": [
+      {
+        "title": "Site Reliability Engineer",
+        "company": "HealthAI",
+        "duration_years": 6,
+        "description": "Developed and maintained core systems using CI/CD and GitHub Actions. Collaborated with cross-functional teams to deliver high-quality products. Led a team of engineers to optimize infrastructure, reducing costs by 15%."
+      }
+    ],
+    "certifications": [],
+    "raw_text": "Avery Anderson\nEmail: avery.anderson@example.com | Phone: 555-7671\n\nSUMMARY\nExperienced Site Reliability Engineer with 6 years of experience specializing in CI/CD, GitHub Actions, Terraform. Passionate about building scalable solutions and driving impact.\n\nEXPERIENCE\nSite Reliability Engineer | HealthAI\nDuration: 6 years\n- Developed and maintained core systems using CI/CD and GitHub Actions.\n- Collaborated with cross-functional teams to deliver high-quality products.\n- Led a team of engineers to optimize infrastructure, reducing costs by 15%.\n\nEDUCATION\nB.S. Computer Science | Tech Institute of Technology | Graduated: 2017\n\nSKILLS\nCI/CD, GitHub Actions, Terraform, Jenkins, Linux, Bash, GCP, AWS\n",
+    "candidate_id": "d900c32a-276c-45c5-8e6a-3b5fa96f8310"
+  },
+  {
+    "full_name": "Morgan Johnson",
+    "total_experience_years": 3,
+    "education": [
+      {
+        "degree": "B.S.",
+        "field": "Computer Science",
+        "institution": "Global University",
+        "year": 2020
+      }
+    ],
+    "skills": {
+      "Programming Languages": [],
+      "Frameworks": [
+        "Scrum",
+        "Jira"
+      ],
+      "Databases": [],
+      "Cloud/DevOps": [],
+      "ML/AI": [],
+      "Soft Skills": [
+        "Product Strategy",
+        "Roadmapping",
+        "UX Design"
+      ]
+    },
+    "work_history": [
+      {
+        "title": "Product Manager",
+        "company": "Fintech Solutions",
+        "duration_years": 3,
+        "description": "Developed and maintained core systems using Scrum and Jira. Collaborated with cross-functional teams to deliver high-quality products."
+      }
+    ],
+    "certifications": [],
+    "raw_text": "Morgan Johnson\nEmail: morgan.johnson@example.com | Phone: 555-8568\n\nSUMMARY\nExperienced Product Manager with 3 years of experience specializing in Scrum, Jira, Product Strategy. Passionate about building scalable solutions and driving impact.\n\nEXPERIENCE\nProduct Manager | Fintech Solutions\nDuration: 3 years\n- Developed and maintained core systems using Scrum and Jira.\n- Collaborated with cross-functional teams to deliver high-quality products.\n\nEDUCATION\nB.S. Computer Science | Global University | Graduated: 2020\n\nSKILLS\nScrum, Jira, Product Strategy, Roadmapping, UX Design\n",
+    "candidate_id": "22412852-5e4e-4b07-8c2a-a48d9ef9bac3"
+  },
+  {
+    "full_name": "Sam Anderson",
+    "total_experience_years": 1,
+    "education": [
+      {
+        "degree": "M.S.",
+        "field": "Computer Science",
+        "institution": "State University",
+        "year": 2022
+      }
+    ],
+    "skills": {
+      "Programming Languages": [
+        "Bash"
+      ],
+      "Frameworks": [
+        "Docker",
+        "CI/CD",
+        "GitHub Actions"
+      ],
+      "Databases": [],
+      "Cloud/DevOps": [
+        "AWS",
+        "Terraform"
+      ],
+      "ML/AI": [],
+      "Soft Skills": []
+    },
+    "work_history": [
+      {
+        "title": "DevOps Engineer",
+        "company": "CloudSystems",
+        "duration_years": 1,
+        "description": "Developed and maintained core systems using Docker and CI/CD. Collaborated with cross-functional teams to deliver high-quality products."
+      }
+    ],
+    "certifications": [],
+    "raw_text": "Sam Anderson\nEmail: sam.anderson@example.com | Phone: 555-4518\n\nSUMMARY\nExperienced DevOps Engineer with 1 years of experience specializing in Docker, CI/CD, GitHub Actions. Passionate about building scalable solutions and driving impact.\n\nEXPERIENCE\nDevOps Engineer | CloudSystems\nDuration: 1 years\n- Developed and maintained core systems using Docker and CI/CD.\n- Collaborated with cross-functional teams to deliver high-quality products.\n\nEDUCATION\nM.S. Computer Science | State University | Graduated: 2022\n\nSKILLS\nDocker, CI/CD, GitHub Actions, Linux, Bash, AWS, Terraform\n",
+    "candidate_id": "08033421-e04c-4652-821b-027804203dcd"
+  },
+  {
+    "full_name": "Jamie Brown",
+    "total_experience_years": 7,
+    "education": [
+      {
+        "degree": "B.S.",
+        "field": "Information Technology",
+        "institution": "National College",
+        "year": 2016
+      }
+    ],
+    "skills": {
+      "Programming Languages": [
+        "SQL"
+      ],
+      "Frameworks": [
+        "NLP",
+        "MLOps",
+        "Computer Vision",
+        "Pandas",
+        "Scikit-Learn"
+      ],
+      "Cloud/DevOps": [
+        "AWS SageMaker"
+      ],
+      "ML/AI": [
+        "NLP",
+        "MLOps",
+        "Computer Vision"
+      ],
+      "Soft Skills": []
+    },
+    "work_history": [
+      {
+        "title": "Machine Learning Engineer",
+        "company": "CloudSystems",
+        "duration_years": 7,
+        "description": "Developed and maintained core systems using NLP and MLOps. Collaborated with cross-functional teams to deliver high-quality products. Led a team of engineers to optimize infrastructure, reducing costs by 15%."
+      }
+    ],
+    "certifications": [],
+    "raw_text": "Jamie Brown\nEmail: jamie.brown@example.com | Phone: 555-5107\n\nSUMMARY\nExperienced Machine Learning Engineer with 7 years of experience specializing in NLP, MLOps, SQL. Passionate about building scalable solutions and driving impact.\n\nEXPERIENCE\nMachine Learning Engineer | CloudSystems\nDuration: 7 years\n- Developed and maintained core systems using NLP and MLOps.\n- Collaborated with cross-functional teams to deliver high-quality products.\n- Led a team of engineers to optimize infrastructure, reducing costs by 15%.\n\nEDUCATION\nB.S. Information Technology | National College | Graduated: 2016\n\nSKILLS\nNLP, MLOps, SQL, Computer Vision, Pandas, AWS SageMaker, Scikit-Learn\n",
+    "candidate_id": "4a17ea54-a29d-4081-b552-41c3ee440d31"
+  },
+  {
+    "full_name": "Blake Williams",
+    "total_experience_years": 9,
+    "education": [
+      {
+        "degree": "M.S.",
+        "field": "Computer Science",
+        "institution": "National College",
+        "year": 2014
+      }
+    ],
+    "skills": {
+      "Programming Languages": [
+        "JavaScript"
+      ],
+      "Frameworks": [
+        "React",
+        "Next.js",
+        "Vue.js",
+        "TailwindCSS",
+        "Redux"
+      ],
+      "Databases": [],
+      "Cloud/DevOps": [],
+      "ML/AI": [],
+      "Soft Skills": []
+    },
+    "work_history": [
+      {
+        "title": "React Developer",
+        "company": "Fintech Solutions",
+        "duration_years": 9,
+        "description": "Developed and maintained core systems using TailwindCSS and JavaScript. Collaborated with cross-functional teams to deliver high-quality products. Led a team of engineers to optimize infrastructure, reducing costs by 15%."
+      }
+    ],
+    "certifications": [],
+    "raw_text": "Blake Williams\nEmail: blake.williams@example.com | Phone: 555-5629\n\nSUMMARY\nExperienced React Developer with 9 years of experience specializing in TailwindCSS, JavaScript, Next.js. Passionate about building scalable solutions and driving impact.\n\nEXPERIENCE\nReact Developer | Fintech Solutions\nDuration: 9 years\n- Developed and maintained core systems using TailwindCSS and JavaScript.\n- Collaborated with cross-functional teams to deliver high-quality products.\n- Led a team of engineers to optimize infrastructure, reducing costs by 15%.\n\nEDUCATION\nM.S. Computer Science | National College | Graduated: 2014\n\nSKILLS\nTailwindCSS, JavaScript, Next.js, Vue.js, React, CSS, Redux\n",
+    "candidate_id": "4eca12e1-0371-41d3-b4c6-0faee414e6ab"
+  },
+  {
+    "full_name": "Riley Moore",
+    "total_experience_years": 9,
+    "education": [
+      {
+        "degree": "M.S.",
+        "field": "Computer Science",
+        "institution": "State University",
+        "year": 2014
+      }
+    ],
+    "skills": {
+      "Programming Languages": [],
+      "Frameworks": [],
+      "Databases": [],
+      "Cloud/DevOps": [],
+      "ML/AI": [],
+      "Soft Skills": [
+        "Jira",
+        "UX Design",
+        "Product Strategy",
+        "Stakeholder Management",
+        "Scrum",
+        "Agile",
+        "Roadmapping"
+      ]
+    },
+    "work_history": [
+      {
+        "title": "Senior Product Manager",
+        "company": "TechCorp",
+        "duration_years": 9,
+        "description": "- Developed and maintained core systems using Jira and UX Design.\n- Collaborated with cross-functional teams to deliver high-quality products.\n- Led a team of engineers to optimize infrastructure, reducing costs by 15%."
+      }
+    ],
+    "certifications": [],
+    "raw_text": "Riley Moore\nEmail: riley.moore@example.com | Phone: 555-4229\n\nSUMMARY\nExperienced Senior Product Manager with 9 years of experience specializing in Jira, UX Design, Product Strategy. Passionate about building scalable solutions and driving impact.\n\nEXPERIENCE\nSenior Product Manager | TechCorp\nDuration: 9 years\n- Developed and maintained core systems using Jira and UX Design.\n- Collaborated with cross-functional teams to deliver high-quality products.\n- Led a team of engineers to optimize infrastructure, reducing costs by 15%.\n\nEDUCATION\nM.S. Computer Science | State University | Graduated: 2014\n\nSKILLS\nJira, UX Design, Product Strategy, Stakeholder Management, Scrum, Agile, Roadmapping\n",
+    "candidate_id": "c43e8f62-a6d7-4df1-a060-db773e68b430"
+  },
+  {
+    "full_name": "Jamie Thomas",
+    "total_experience_years": 9,
+    "education": [
+      {
+        "degree": "B.S.",
+        "field": "Computer Science",
+        "institution": "Tech Institute of Technology",
+        "year": 2014
+      }
+    ],
+    "skills": {
+      "Programming Languages": [],
+      "Frameworks": [],
+      "Databases": [],
+      "Cloud/DevOps": [],
+      "ML/AI": [],
+      "Soft Skills": [
+        "UX Design",
+        "Scrum",
+        "Jira",
+        "Product Strategy",
+        "Data Analysis",
+        "Roadmapping",
+        "A/B Testing",
+        "Agile"
+      ]
+    },
+    "work_history": [
+      {
+        "title": "Senior Product Manager",
+        "company": "TechCorp",
+        "duration_years": 9,
+        "description": "Developed and maintained core systems using UX Design and Scrum. Collaborated with cross-functional teams to deliver high-quality products. Led a team of engineers to optimize infrastructure, reducing costs by 15%."
+      }
+    ],
+    "certifications": [],
+    "raw_text": "Jamie Thomas\nEmail: jamie.thomas@example.com | Phone: 555-8676\n\nSUMMARY\nExperienced Senior Product Manager with 9 years of experience specializing in UX Design, Scrum, Jira. Passionate about building scalable solutions and driving impact.\n\nEXPERIENCE\nSenior Product Manager | TechCorp\nDuration: 9 years\n- Developed and maintained core systems using UX Design and Scrum.\n- Collaborated with cross-functional teams to deliver high-quality products.\n- Led a team of engineers to optimize infrastructure, reducing costs by 15%.\n\nEDUCATION\nB.S. Computer Science | Tech Institute of Technology | Graduated: 2014\n\nSKILLS\nUX Design, Scrum, Jira, Product Strategy, Data Analysis, Roadmapping, A/B Testing, Agile\n",
+    "candidate_id": "25f26fb4-39ab-40d4-94a6-c2a9ab5abc3a"
+  },
+  {
+    "full_name": "Casey Johnson",
+    "total_experience_years": 1,
+    "education": [
+      {
+        "degree": "B.A.",
+        "field": "Business Administration",
+        "institution": "State University",
+        "year": 2022
+      }
+    ],
+    "skills": {
+      "Programming Languages": [
+        "Python"
+      ],
+      "Frameworks": [
+        "TensorFlow",
+        "Scikit-Learn",
+        "PyTorch"
+      ],
+      "Databases": [],
+      "Cloud/DevOps": [
+        "AWS SageMaker",
+        "MLOps"
+      ],
+      "ML/AI": [
+        "Computer Vision"
+      ],
+      "Soft Skills": []
+    },
+    "work_history": [
+      {
+        "title": "Data Scientist",
+        "company": "Fintech Solutions",
+        "duration_years": 1,
+        "description": "Developed and maintained core systems using Python and TensorFlow. Collaborated with cross-functional teams to deliver high-quality products."
+      }
+    ],
+    "certifications": [],
+    "raw_text": "Casey Johnson\nEmail: casey.johnson@example.com | Phone: 555-6271\n\nSUMMARY\nExperienced Data Scientist with 1 years of experience specializing in Python, TensorFlow, Scikit-Learn. Passionate about building scalable solutions and driving impact.\n\nEXPERIENCE\nData Scientist | Fintech Solutions\nDuration: 1 years\n- Developed and maintained core systems using Python and TensorFlow.\n- Collaborated with cross-functional teams to deliver high-quality products.\n\nEDUCATION\nB.A. Business Administration | State University | Graduated: 2022\n\nSKILLS\nPython, TensorFlow, Scikit-Learn, AWS SageMaker, MLOps, PyTorch, Computer Vision\n",
+    "candidate_id": "b59acf35-252d-45a2-9dd3-d507e07fd506"
+  },
+  {
+    "full_name": "Alex Moore",
+    "total_experience_years": 6,
+    "education": [
+      {
+        "degree": "B.S.",
+        "field": "Information Technology",
+        "institution": "Global University",
+        "year": 2017
+      }
+    ],
+    "skills": {
+      "Programming Languages": [
+        "JavaScript",
+        "TypeScript"
+      ],
+      "Frameworks": [
+        "React",
+        "Redux",
+        "Next.js",
+        "TailwindCSS",
+        "Vue.js"
+      ],
+      "Soft Skills": [
+        "Collaboration",
+        "Team Leadership"
+      ]
+    },
+    "work_history": [
+      {
+        "title": "React Developer",
+        "company": "TechCorp",
+        "duration_years": 6,
+        "description": "Developed and maintained core systems using TailwindCSS and Figma. Collaborated with cross-functional teams to deliver high-quality products. Led a team of engineers to optimize infrastructure, reducing costs by 15%."
+      }
+    ],
+    "certifications": [],
+    "raw_text": "Alex Moore\nEmail: alex.moore@example.com | Phone: 555-5224\n\nSUMMARY\nExperienced React Developer with 6 years of experience specializing in TailwindCSS, Figma, React. Passionate about building scalable solutions and driving impact.\n\nEXPERIENCE\nReact Developer | TechCorp\nDuration: 6 years\n- Developed and maintained core systems using TailwindCSS and Figma.\n- Collaborated with cross-functional teams to deliver high-quality products.\n- Led a team of engineers to optimize infrastructure, reducing costs by 15%.\n\nEDUCATION\nB.S. Information Technology | Global University | Graduated: 2017\n\nSKILLS\nTailwindCSS, Figma, React, Redux, Next.js, HTML, JavaScript, CSS, Vue.js, TypeScript\n",
+    "candidate_id": "34ee6ea2-72a9-41ef-b79c-5ad1b8f4b685"
+  },
+  {
+    "full_name": "Sam Taylor",
+    "total_experience_years": 4,
+    "education": [
+      {
+        "degree": "M.S.",
+        "field": "Computer Science",
+        "institution": "National College",
+        "year": 2019
+      }
+    ],
+    "skills": {
+      "Programming Languages": [
+        "Python"
+      ],
+      "Frameworks": [
+        "Pandas",
+        "TensorFlow"
+      ],
+      "Cloud/DevOps": [
+        "AWS SageMaker"
+      ],
+      "ML/AI": [
+        "MLOps",
+        "NLP",
+        "Computer Vision"
+      ],
+      "Soft Skills": []
+    },
+    "work_history": [
+      {
+        "title": "Machine Learning Engineer",
+        "company": "HealthAI",
+        "duration_years": 4,
+        "description": "Developed and maintained core systems using Pandas and MLOps. Collaborated with cross-functional teams to deliver high-quality products. Led a team of engineers to optimize infrastructure, reducing costs by 15%."
+      }
+    ],
+    "certifications": [],
+    "raw_text": "Sam Taylor\nEmail: sam.taylor@example.com | Phone: 555-4756\n\nSUMMARY\nExperienced Machine Learning Engineer with 4 years of experience specializing in Pandas, MLOps, Python. Passionate about building scalable solutions and driving impact.\n\nEXPERIENCE\nMachine Learning Engineer | HealthAI\nDuration: 4 years\n- Developed and maintained core systems using Pandas and MLOps.\n- Collaborated with cross-functional teams to deliver high-quality products.\n- Led a team of engineers to optimize infrastructure, reducing costs by 15%.\n\nEDUCATION\nM.S. Computer Science | National College | Graduated: 2019\n\nSKILLS\nPandas, MLOps, Python, NLP, AWS SageMaker, Computer Vision, TensorFlow\n",
+    "candidate_id": "2498e3b4-aabb-4a5f-8f5e-7804b8bcfd4c"
+  },
+  {
+    "full_name": "Jamie Taylor",
+    "total_experience_years": 9,
+    "education": [
+      {
+        "degree": "B.S.",
+        "field": "Computer Science",
+        "institution": "National College",
+        "year": 2014
+      }
+    ],
+    "skills": {
+      "Programming Languages": [],
+      "Frameworks": [
+        "Agile",
+        "Scrum"
+      ],
+      "Databases": [],
+      "Cloud/DevOps": [],
+      "ML/AI": [],
+      "Soft Skills": [
+        "Data Analysis",
+        "UX Design",
+        "Roadmapping",
+        "A/B Testing",
+        "Product Strategy",
+        "Stakeholder Management"
+      ]
+    },
+    "work_history": [
+      {
+        "title": "Senior Product Manager",
+        "company": "CloudSystems",
+        "duration_years": 9,
+        "description": "Developed and maintained core systems using Data Analysis and UX Design. Collaborated with cross-functional teams to deliver high-quality products. Led a team of engineers to optimize infrastructure, reducing costs by 15%."
+      }
+    ],
+    "certifications": [],
+    "raw_text": "Jamie Taylor\nEmail: jamie.taylor@example.com | Phone: 555-3405\n\nSUMMARY\nExperienced Senior Product Manager with 9 years of experience specializing in Data Analysis, UX Design, Agile. Passionate about building scalable solutions and driving impact.\n\nEXPERIENCE\nSenior Product Manager | CloudSystems\nDuration: 9 years\n- Developed and maintained core systems using Data Analysis and UX Design.\n- Collaborated with cross-functional teams to deliver high-quality products.\n- Led a team of engineers to optimize infrastructure, reducing costs by 15%.\n\nEDUCATION\nB.S. Computer Science | National College | Graduated: 2014\n\nSKILLS\nData Analysis, UX Design, Agile, Scrum, Roadmapping, A/B Testing, Product Strategy, Stakeholder Management\n",
+    "candidate_id": "a12bb851-0c13-4362-aca5-83d8ebdd751a"
+  },
+  {
+    "full_name": "Taylor Smith",
+    "total_experience_years": 2,
+    "education": [
+      {
+        "degree": "M.S.",
+        "field": "Computer Science",
+        "institution": "State University",
+        "year": 2021
+      }
+    ],
+    "skills": {
+      "Programming Languages": [
+        "Java",
+        "Python"
+      ],
+      "Frameworks": [
+        "Django"
+      ],
+      "Databases": [
+        "PostgreSQL"
+      ],
+      "Cloud/DevOps": [
+        "AWS"
+      ],
+      "Soft Skills": [
+        "collaboration"
+      ]
+    },
+    "work_history": [
+      {
+        "title": "Backend Engineer",
+        "company": "TechCorp",
+        "duration_years": 2,
+        "description": "Developed and maintained core systems using PostgreSQL and Django. Collaborated with cross-functional teams to deliver high-quality products."
+      }
+    ],
+    "certifications": [],
+    "raw_text": "Taylor Smith\nEmail: taylor.smith@example.com | Phone: 555-6740\n\nSUMMARY\nExperienced Backend Engineer with 2 years of experience specializing in PostgreSQL, Django, Java. Passionate about building scalable solutions and driving impact.\n\nEXPERIENCE\nBackend Engineer | TechCorp\nDuration: 2 years\n- Developed and maintained core systems using PostgreSQL and Django.\n- Collaborated with cross-functional teams to deliver high-quality products.\n\nEDUCATION\nM.S. Computer Science | State University | Graduated: 2021\n\nSKILLS\nPostgreSQL, Django, Java, AWS, REST APIs, Python\n",
+    "candidate_id": "a800c82a-5b06-4400-8202-7b05b623df8f"
+  },
+  {
+    "full_name": "Jamie Johnson",
+    "total_experience_years": 2,
+    "education": [
+      {
+        "degree": "B.S.",
+        "field": "Information Technology",
+        "institution": "Global University",
+        "year": 2021
+      }
+    ],
+    "skills": {
+      "Soft Skills": [
+        "Stakeholder Management",
+        "Data Analysis",
+        "A/B Testing",
+        "Product Strategy",
+        "Scrum",
+        "Agile"
+      ]
+    },
+    "work_history": [
+      {
+        "title": "Product Manager",
+        "company": "Innovate LLC",
+        "duration_years": 2,
+        "description": "Developed and maintained core systems using Stakeholder Management and Data Analysis. Collaborated with cross-functional teams to deliver high-quality products."
+      }
+    ],
+    "certifications": [],
+    "raw_text": "Jamie Johnson\nEmail: jamie.johnson@example.com | Phone: 555-9095\n\nSUMMARY\nExperienced Product Manager with 2 years of experience specializing in Stakeholder Management, Data Analysis, A/B Testing. Passionate about building scalable solutions and driving impact.\n\nEXPERIENCE\nProduct Manager | Innovate LLC\nDuration: 2 years\n- Developed and maintained core systems using Stakeholder Management and Data Analysis.\n- Collaborated with cross-functional teams to deliver high-quality products.\n\nEDUCATION\nB.S. Information Technology | Global University | Graduated: 2021\n\nSKILLS\nStakeholder Management, Data Analysis, A/B Testing, Product Strategy, Scrum, Agile\n",
+    "candidate_id": "fac39ff7-219e-4563-981d-3aec5cd06231"
+  },
+  {
+    "full_name": "Morgan Johnson",
+    "total_experience_years": 9,
+    "education": [
+      {
+        "degree": "B.A.",
+        "field": "Business Administration",
+        "institution": "State University",
+        "year": 2014
+      }
+    ],
+    "skills": {
+      "Programming Languages": [
+        "Python"
+      ],
+      "Frameworks": [
+        "Scikit-Learn",
+        "PyTorch",
+        "TensorFlow"
+      ],
+      "Databases": [
+        "SQL"
+      ],
+      "Cloud/DevOps": [
+        "AWS SageMaker"
+      ],
+      "ML/AI": [
+        "NLP",
+        "MLOps",
+        "Computer Vision"
+      ],
+      "Soft Skills": []
+    },
+    "work_history": [
+      {
+        "title": "Machine Learning Engineer",
+        "company": "TechCorp",
+        "duration_years": 9,
+        "description": "Developed and maintained core systems using Scikit-Learn and PyTorch. Collaborated with cross-functional teams to deliver high-quality products. Led a team of engineers to optimize infrastructure, reducing costs by 15%."
+      }
+    ],
+    "certifications": [],
+    "raw_text": "Morgan Johnson\nEmail: morgan.johnson@example.com | Phone: 555-6930\n\nSUMMARY\nExperienced Machine Learning Engineer with 9 years of experience specializing in Scikit-Learn, PyTorch, Python. Passionate about building scalable solutions and driving impact.\n\nEXPERIENCE\nMachine Learning Engineer | TechCorp\nDuration: 9 years\n- Developed and maintained core systems using Scikit-Learn and PyTorch.\n- Collaborated with cross-functional teams to deliver high-quality products.\n- Led a team of engineers to optimize infrastructure, reducing costs by 15%.\n\nEDUCATION\nB.A. Business Administration | State University | Graduated: 2014\n\nSKILLS\nScikit-Learn, PyTorch, Python, NLP, TensorFlow, MLOps, Computer Vision, SQL, AWS SageMaker, Pandas\n",
+    "candidate_id": "66aa55ab-f959-4b9b-ac5f-15b7d95a1d5d"
+  }
+]

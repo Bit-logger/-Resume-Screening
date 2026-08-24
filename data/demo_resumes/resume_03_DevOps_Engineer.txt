@@ -1,0 +1,18 @@
+Drew Davis
+Email: drew.davis@example.com | Phone: 555-7609
+
+SUMMARY
+Experienced Site Reliability Engineer with 9 years of experience specializing in Kubernetes, Terraform, Jenkins. Passionate about building scalable solutions and driving impact.
+
+EXPERIENCE
+Site Reliability Engineer | GlobalTech
+Duration: 9 years
+- Developed and maintained core systems using Kubernetes and Terraform.
+- Collaborated with cross-functional teams to deliver high-quality products.
+- Led a team of engineers to optimize infrastructure, reducing costs by 15%.
+
+EDUCATION
+M.S. Computer Science | Tech Institute of Technology | Graduated: 2014
+
+SKILLS
+Kubernetes, Terraform, Jenkins, AWS, Docker, Linux, CI/CD, GCP

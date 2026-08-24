@@ -1,0 +1,18 @@
+Riley Moore
+Email: riley.moore@example.com | Phone: 555-4229
+
+SUMMARY
+Experienced Senior Product Manager with 9 years of experience specializing in Jira, UX Design, Product Strategy. Passionate about building scalable solutions and driving impact.
+
+EXPERIENCE
+Senior Product Manager | TechCorp
+Duration: 9 years
+- Developed and maintained core systems using Jira and UX Design.
+- Collaborated with cross-functional teams to deliver high-quality products.
+- Led a team of engineers to optimize infrastructure, reducing costs by 15%.
+
+EDUCATION
+M.S. Computer Science | State University | Graduated: 2014
+
+SKILLS
+Jira, UX Design, Product Strategy, Stakeholder Management, Scrum, Agile, Roadmapping

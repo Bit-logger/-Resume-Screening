@@ -1,0 +1,19 @@
+Job Title: Mid/Senior Frontend Engineer
+Minimum Experience: 5+ years
+
+About the Role:
+We are looking for a Mid/Senior Frontend Engineer to join our fast-paced engineering team. You will be responsible for designing and implementing critical systems.
+
+Required Skills:
+- Vue.js
+- CSS
+- Figma
+- TailwindCSS
+
+Preferred Skills:
+- Next.js
+- JavaScript
+- React
+
+Education Requirement:
+Bachelor's degree in a relevant field.

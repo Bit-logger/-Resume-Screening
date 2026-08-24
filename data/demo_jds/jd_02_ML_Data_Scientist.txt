@@ -1,0 +1,19 @@
+Job Title: Junior ML/Data Scientist
+Minimum Experience: 1+ years
+
+About the Role:
+We are looking for a Junior ML/Data Scientist to join our fast-paced engineering team. You will be responsible for designing and implementing critical systems.
+
+Required Skills:
+- MLOps
+- NLP
+- TensorFlow
+- AWS SageMaker
+
+Preferred Skills:
+- SQL
+- Pandas
+- Scikit-Learn
+
+Education Requirement:
+Bachelor's degree in a relevant field.

@@ -1,0 +1,18 @@
+Blake Thomas
+Email: blake.thomas@example.com | Phone: 555-4430
+
+SUMMARY
+Experienced Site Reliability Engineer with 5 years of experience specializing in Jenkins, GitHub Actions, Terraform. Passionate about building scalable solutions and driving impact.
+
+EXPERIENCE
+Site Reliability Engineer | DataWorks
+Duration: 5 years
+- Developed and maintained core systems using Jenkins and GitHub Actions.
+- Collaborated with cross-functional teams to deliver high-quality products.
+- Led a team of engineers to optimize infrastructure, reducing costs by 15%.
+
+EDUCATION
+M.S. Computer Science | State University | Graduated: 2018
+
+SKILLS
+Jenkins, GitHub Actions, Terraform, GCP, Linux, Docker, CI/CD, Kubernetes
